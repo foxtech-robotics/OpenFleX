@@ -5,13 +5,13 @@
 
 ---
 
-[官方文档](http://docs.openarmx.com/) | [GitHub 组织](https://github.com/orgs/OpenFleX-Wheeled-Humanoid)
+[GitHub 组织](https://github.com/orgs/foxtech-robotics)
 
 ![OpenFlex 封面](./image/cover.gif)
 
 [播放完整 OpenFlex 视频](./image/cover.mp4)
 
-OpenFlex 是由成都长数机器人有限公司开发的开源全身人形机器人平台，基于 ROS 2 构建，集成双臂、移动底盘、升降台和头部系统，覆盖从机器人描述、底层驱动、VR遥操作到自主导航的完整技术栈。本页汇总了平台核心软件包的关键信息，帮助开发者快速定位所需模块。
+本页汇总了平台核心软件包的关键信息，帮助开发者快速定位所需模块。
 
 ---
 
@@ -268,7 +268,7 @@ Pico VR设备姿态桥接包，通过UDP接收VR手柄数据并发布为ROS 2话
 
 ## 7. openflex_rtabmap
 
-使用 OpenFlex 控制中心或终端完成建图、地图编辑与导出，并在 RViz 发送单点目标或多点路线。导航时可选相机辅助重定位或纯雷达重定位，底盘可选全向模式或朝前模式。操作步骤见[新版导航使用指南](https://github.com/OpenFleX-Wheeled-Humanoid/openflex_rtabmap/blob/v1.0_basic/README_ZH.md)。
+使用 OpenFlex 控制中心或终端完成建图、地图编辑与导出，并在 RViz 发送单点目标或多点路线。导航时可选相机辅助重定位或纯雷达重定位，底盘可选全向模式或朝前模式。操作步骤见[新版导航使用指南](https://github.com/foxtech-robotics/openflex_rtabmap/blob/v1.0_basic/README_ZH.md)。
 
 ---
 
@@ -372,3 +372,4 @@ bash src/OpenFleX/install_openflex_drivers_and_build.sh --compile --dry-run
 | 📱 电话/WhatsApp | +86 186 9812 6104 |
 | 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
 | 👤 联系人 | 张女士 |
+| 🛒 获取 | [购买](https://store.foxtech.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [了解更多](https://www.foxtechrobotics.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |
