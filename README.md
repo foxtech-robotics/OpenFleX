@@ -365,15 +365,10 @@ This package is part of the OpenFlex full-body humanoid robot platform ecosystem
 ---
 
 ## 📞 Contact Us
-
-### Chengdu Changshu Robot Co., Ltd.
-**Chengdu Changshu Robotics Co., Ltd.**
-
+### FOXTECH
 | Contact | Information |
-|---------|-------------|
-| 📧 Email | openarmrobot@gmail.com |
-| 📱 Phone/WeChat | +86-17746530375 |
-| 🌐 Website | https://openarmx.com/ |
-| 🌐 Docs | http://docs.openarmx.com/ |
-| 📍 Address | Tianjin Xiqing District · Daochao Robot Experience Base (City of Tomorrow) · Tianjin Humanoid Robot Center |
-| 👤 Contact Person | Mr. Wang |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |
