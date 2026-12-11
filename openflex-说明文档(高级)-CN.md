@@ -61,7 +61,7 @@
 | `~/.openflex/lidar_config.yaml` | `host_network.ip`、`lidars.mid360.device_ip` |
 | `~/.openflex/cameras_config.yaml` | `cameras.base.serial_no` |
 
-`openflex_rtabmap` 启动时会在 `$ROS_HOME/openflex_rtabmap/` 生成 Livox 驱动使用的 JSON。未设置 `ROS_HOME` 时，使用 `~/.ros/openflex_rtabmap/`。修改设备配置后，重启对应的 launch。[配置索引](https://github.com/OpenFleX-Wheeled-Humanoid/openflex_rtabmap/blob/v1.0_basic/config/README_ZH.md)列出了包内的传感器和导航参数。
+`openflex_rtabmap` 启动时会在 `$ROS_HOME/openflex_rtabmap/` 生成 Livox 驱动使用的 JSON。未设置 `ROS_HOME` 时，使用 `~/.ros/openflex_rtabmap/`。修改设备配置后，重启对应的 launch。[配置索引](https://github.com/foxtech-robotics/openflex_rtabmap/blob/v1.0_basic/config/README_ZH.md)列出了包内的传感器和导航参数。
 
 ### 1.2 单独检查传感器
 
@@ -206,7 +206,7 @@ ros2 launch openflex_rtabmap navigation.launch.py \
 | 碰撞监测 | 导航默认启用 Collision Monitor，使用点云和配置的停止区、减速区。 |
 | 行为树 | `navigate_to_pose_replan_on_invalid.xml` 用于单目标。`navigate_through_poses.xml` 用于 **Through Poses**。 |
 
-路线失败时，先在 RViz 检查位姿和地图，再查看全局路径、两张代价地图及目标是否可通行。已有路径但底盘不动时，检查定位状态和底盘最终速度指令，判断问题出在定位、指令链路还是底盘。配置文件见[配置索引](https://github.com/OpenFleX-Wheeled-Humanoid/openflex_rtabmap/blob/v1.0_basic/config/README_ZH.md)。
+路线失败时，先在 RViz 检查位姿和地图，再查看全局路径、两张代价地图及目标是否可通行。已有路径但底盘不动时，检查定位状态和底盘最终速度指令，判断问题出在定位、指令链路还是底盘。配置文件见[配置索引](https://github.com/foxtech-robotics/openflex_rtabmap/blob/v1.0_basic/config/README_ZH.md)。
 
 ---
 

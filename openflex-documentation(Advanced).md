@@ -54,7 +54,7 @@ Default mapping uses the Livox MID-360 LiDAR, its built-in IMU, and the base Rea
 | `~/.openflex/lidar_config.yaml` | `host_network.ip` and `lidars.mid360.device_ip` |
 | `~/.openflex/cameras_config.yaml` | `cameras.base.serial_no` |
 
-At launch, `openflex_rtabmap` generates the Livox driver's JSON under `$ROS_HOME/openflex_rtabmap/`, using `~/.ros/openflex_rtabmap/` when `ROS_HOME` is unset. Restart the active launch after changing sensor settings. The [configuration reference](https://github.com/OpenFleX-Wheeled-Humanoid/openflex_rtabmap/blob/v1.0_basic/config/README.md) lists the package's sensor and navigation settings.
+At launch, `openflex_rtabmap` generates the Livox driver's JSON under `$ROS_HOME/openflex_rtabmap/`, using `~/.ros/openflex_rtabmap/` when `ROS_HOME` is unset. Restart the active launch after changing sensor settings. The [configuration reference](https://github.com/foxtech-robotics/openflex_rtabmap/blob/v1.0_basic/config/README.md) lists the package's sensor and navigation settings.
 
 ### 1.2 Check Sensors Separately
 
