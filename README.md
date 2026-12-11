@@ -270,7 +270,7 @@ Pico VR device pose bridge package that receives VR controller data via UDP and 
 
 ## 7. openflex_rtabmap
 
-Use the OpenFlex Control Center or the terminal to create, edit, and export maps, then send a single goal or a route in RViz. Choose camera-assisted or LiDAR-only relocalization and omnidirectional or heading-forward motion. See the [navigation user guide](https://github.com/OpenFleX-Wheeled-Humanoid/openflex_rtabmap/blob/v1.0_basic/README.md) for instructions.
+Use the OpenFlex Control Center or the terminal to create, edit, and export maps, then send a single goal or a route in RViz. Choose camera-assisted or LiDAR-only relocalization and omnidirectional or heading-forward motion. See the [navigation user guide](https://github.com/foxtech-robotics/openflex_rtabmap/blob/v1.0_basic/README.md) for instructions.
 
 ---
 
