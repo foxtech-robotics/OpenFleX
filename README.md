@@ -5,7 +5,7 @@ English | [中文](./README_CN.md)
 
 ---
 
-[Official Docs](http://docs.openarmx.com/) | [GitHub Organization](https://github.com/openarmx)
+[GitHub Organization](https://github.com/foxtech-robotics)
 
 ![OpenFlex Cover](./image/cover.gif)
 
