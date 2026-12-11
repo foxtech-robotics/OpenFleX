@@ -39,6 +39,13 @@
 
 ---
 
+> ### 📦 选购 OpenFleX 轮足人形机器人!
+> 获取你的 OpenFleX 轮足人形机器人，加入全球社区！ 
+> 
+> [**选购 →**](https://store.foxtech.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm)
+
+---
+
 ## 包索引
 
 ```

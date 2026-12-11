@@ -39,6 +39,13 @@ OpenFlex is an open-source full-body humanoid robot platform developed by Chengd
 
 ---
 
+> ### 📦 Purchase Your OpenFleX Wheeled-Humanoid Robot!
+> Get your **OpenFleX Wheeled-Humanoid Robot**, and join the global community!  
+> 
+> [**Buy Now →**](https://store.foxtech.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm)
+
+---
+
 ## Package Index
 
 ```
